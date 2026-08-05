@@ -92,7 +92,7 @@ Analysis of ratings, pricing, location, and delivery trends across restaurant da
 
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nulakalanani&theme=github-dark&hide_border=true" alt="GitHub Streak"/>
+  <img src="[https://streak-stats.demolab.com?user=Nulakalanani&theme=github-dark&hide_border=true](https://streak-stats.demolab.com?user=Nulakalanani&theme=github-dark&cb=1)" alt="GitHub Streak"/>
 </p>
 
 ---
