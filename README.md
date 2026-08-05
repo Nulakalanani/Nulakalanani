@@ -90,12 +90,6 @@ Analysis of ratings, pricing, location, and delivery trends across restaurant da
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nulakalanani&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nulakalanani&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Nulakalanani&theme=github-dark&hide_border=true" alt="GitHub Streak"/>
