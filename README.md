@@ -90,8 +90,6 @@ Analysis of ratings, pricing, location, and delivery trends across restaurant da
 
 ---
 
----
-
 ## 📫 Connect With Me
 
 - 🔗 LinkedIn: [naninulakala](https://www.linkedin.com/in/naninulakala)
