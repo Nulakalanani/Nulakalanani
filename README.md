@@ -96,4 +96,3 @@ Analysis of ratings, pricing, location, and delivery trends across restaurant da
 - 💻 GitHub: [@Nulakalanani](https://github.com/Nulakalanani)
 - 📧 Email: nulakalanani@gmail.com
 
-<p align="center"><i>⭐ Building toward a Master's in Germany and a career in AI — one project at a time.</i></p>
